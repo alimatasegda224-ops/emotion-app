@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recherche Complète - Intelligence Émotionnelle des LLM</title>
+
+<style>
+:root{
+  --primary:#0f172a;
+  --accent:#1d4ed8;
+  --bg:#f1f5f9;
+  --card:#ffffff;
+}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:var(--bg);
+  color:#111;
+}
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:50px;
+  text-align:center;
+}
+
+.container{ display:flex; }
+
+nav{
+  width:280px;
+  background:#e2e8f0;
+  padding:20px;
+  position:sticky;
+  top:0;
+  height:100vh;
+  overflow-y:auto;
+}
+
+nav button{
+  display:block;
+  width:100%;
+  margin-bottom:10px;
+  padding:10px;
+  border:none;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  border-radius:6px;
+  text-align:left;
+  font-size:14px;
+}
+
+nav button:hover{ background:#1e40af; }
+
+main{ flex:1; padding:50px; }
+
+section{
+  background:var(--card);
+  padding:35px;
+  margin-bottom:35px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2{ color:var(--primary); }
+
+a{ color:var(--accent); }
+
+p{ text-align:justify; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Évaluation Approfondie de l’Intelligence Émotionnelle des LLM</h1>
+<p><strong>SEGDA R. Alimata Saadia</strong><br>
+Étudiante en 3ème année – 2iE<br>
+Filière IIAA – Informatique, Intelligence Artificielle et Applications<br>
+Cours : Introduction aux LLMs – Mr BAZONGO</p>
+</header>
+
+<div class="container">
+
+<nav>
+<button onclick="document.getElementById('intro').scrollIntoView()">Introduction</button>
+<button onclick="document.getElementById('questions').scrollIntoView()">Questions</button>
+<button onclick="document.getElementById('etudes').scrollIntoView()">Les 5 Études</button>
+<button onclick="document.getElementById('methodes').scrollIntoView()">Méthodologie</button>
+<button onclick="document.getElementById('experiences').scrollIntoView()">Mes Expériences</button>
+<button onclick="document.getElementById('analyse').scrollIntoView()">Analyse</button>
+<button onclick="document.getElementById('limites').scrollIntoView()">Limites</button>
+<button onclick="document.getElementById('recommandations').scrollIntoView()">Recommandations</button>
+<button onclick="document.getElementById('conclusion').scrollIntoView()">Conclusion</button>
+</nav>
+
+<main>
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>
+Cette recherche analyse en profondeur l’intelligence émotionnelle des grands modèles de langage à partir de cinq études scientifiques majeures et de mes propres expérimentations réalisées dans le cadre du cours d’Introduction aux LLMs.
+Etude qui me tiens vraiment à coeur car les question sur la phylosophie, la psychologie, le bien étre, l'intelliegence émotionnelle de l'homme surtout et bien d'autres questions dans cette lancée me passionne et me fascine.
+</p>
+</section>
+
+<section id="questions">
+<h2>Mes Questions de Recherche</h2>
+<p>
+Je me suis demandé si les LLM comprennent réellement les émotions ?, pourquoi ils surpassent parfois les humains dans certains tests ?, si au niveau de l'homme meme l'intelligence émotionnelle est assez élevée ?, 
+n'est ce pas pour ca que des machines concuent par l'homme lui meme les surpassent en termes d'intelligence émotionnelle ?, si les stimuli émotionnels améliorent leurs performances ?, et si les comparaisons actuelles sont méthodologiquement équitables ?.
+</p>
+</section>
+
+<section id="etudes">
+<h2>Les Cinq Études Scientifiques Utilisées</h2>
+
+<p><strong>1. SECEU (Wang et al., 2023)</strong>  
+<a href="https://doi.org/10.1177/18344909231213958" target="_blank">Lien DOI</a>  
+→ Mesure de la compréhension émotionnelle complexe.  
+Résultat : GPT-4 dépasse la moyenne humaine.  
+Limite : test principalement textuel.</p>
+
+<p><strong>2. EmoBench (Sabour et al., ACL 2024)</strong>  
+<a href="https://aclanthology.org/2024.acl-long.326/" target="_blank">Lien ACL</a>  
+→ 400 questions conçues manuellement.  
+Résultat : écart significatif entre humains et LLM dans le raisonnement profond.  
+Limite : benchmark encore limité en multimodalité.</p>
+
+<p><strong>3. Théorie de l’Esprit (Kosinski, PNAS 2024)</strong>  
+<a href="https://doi.org/10.1073/pnas.2405460121" target="_blank">Lien DOI</a>  
+→ Tests de fausse croyance.  
+Résultat : GPT-4 réussit 75% des tâches.  
+Limite : peut refléter l’entraînement linguistique massif.</p>
+
+<p><strong>4. EmotionPrompt (Li et al., 2023)</strong>  
+<a href="https://doi.org/10.48550/arXiv.2307.11760" target="_blank">Lien arXiv</a>  
+→ Stimuli émotionnels dans les prompts.  
+Résultat : amélioration des performances jusqu’à 115% sur certains tests.  
+Limite : dépend fortement du contexte de formulation.</p>
+
+<p><strong>5. Études de génération et comparaison de tests</strong>  
+→ GPT-4 peut générer des items émotionnels de difficulté équivalente aux originaux.  
+Corrélations modérées observées (r ≈ 0,46).  
+Limite : qualité dépend du design expérimental.</p>
+
+</section>
+
+<section id="methodes">
+<h2>Méthodologie Scientifique</h2>
+<p>
+Les études utilisent des tests basés sur la performance QE= Quotient émotionnel, des tests ToM(taches de théorie de l'esprit), standardisation des scores (moyenne=100, écart-type=15), 
+analyses statistiques (corrélations, tailles d’effets), alpha de Cronbach, validation de construit et comparaisons avec normes humaines et beaucoup de formules mathématiques comme la distance euclidienne.
+</p>
+</section>
+
+<section id="experiences">
+<h2>Mes Expérimentations</h2>
+<p>
+J’ai simulé des tests émotionnels inspirés du SECEU, j'ai comparé les résultats des humains à celle des LLMs comme ChatGPT, Claude, Deepseek, Gemini... en termes de facteurs comme l'émotion, l'emphatie, le contexte, la clarté, et la sotution tous sur 3 qui donnent en score complet sur 15, 
+et d’EmoBench en créant des scénarios de stress, de frustration, de peur, d'anxiété, de joix, de coourage, de confiance en soi, d'emphatie, de tristesse, conflit et régulation émotionnelle et bien d'autres sentiments couvrant plusieurs domaines. 
+J’ai également conçu un mini-benchmark personnel et réfléchi à une application EmotionPrompt permettant de comparer les reponses d'un prompt neutre et un prompt émotionnel, leur impact émotionnel, et j'ai comparer les 2 scores.
+</p>
+</section>
+
+<section id="analyse">
+<h2>Analyse Approfondie</h2>
+<p>
+Les LLM excellent dans les tâches structurées, de l'analyse à la solution finale proposée pas comme les humains moyens mais leurs performances reflètent principalement une modélisation statistique du langage émotionnel le modèle a beaucoup appris sur des patterns. 
+Ils ne possèdent pas d’expérience émotionnelle vécue, il ne peut pas par exemple ressentir les papillons dans le ventre qu'on ressens quand on voit la personne dont on est amoureux, en gros ne ressens aucune émotion, stimule très bien plus que les humains.
+</p>
+</section>
+
+<section id="limites">
+<h2>Limites Générales</h2>
+<p>
+Les tests sont textuels, couvrent une une branche des 4 de MSCEIT (Mayer-Salovey-Caruso Emotional Intelligence Test). 
+Le test de référence mondial pour mesurer l'IE chez les humains, créé en 2002. Il comporte 4 branches testées séparément : (1) Percevoir, (2) Comprendre, (3) Utiliser, (4) Gérer... 
+souvent comparés à des populations moyennes pas des experts de l'intelligence émotionnelle, et peuvent être influencés par les données d’entraînement, 
+l'intelligence émotionnelle d'un LLM dépend énormement de ses données d'entrainement. Ils ne mesurent pas la conscience émotionnelle réelle puisqu'il y'a n'as pas vraiment, ce sont des machines entrainées sur des milliards de données.
+</p>
+</section>
+
+<section id="recommandations">
+<h2>Recommandations</h2>
+<p>
+Développer des benchmarks multimodaux, intégrer des scénarios plus réalistes, comparer aux experts, améliorer la transparence des modèles et encadrer les usages émotionnels de l’IA.
+</p>
+</section>
+
+<section id="conclusion">
+<h2>Conclusion</h2>
+<p>
+Cette recherche m’a permis de comprendre que l’intelligence émotionnelle des LLM est impressionnante mais différente de celle des humains. Les modèles simulent efficacement les structures émotionnelles grâce à l’apprentissage massif, mais ne ressentent pas les émotions.
+</p>
+</section>
+
+</main>
+</div>
+
+</body>
+</html>
